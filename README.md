@@ -3,10 +3,11 @@
 
 1. Install python libraries.
 2. In any complier install python extension.
+3. Run in the terminal
 
-###For windows in termial to run the software command-
+###  For windows 
 > python keylogger.py
 
 
-###2.For MacOS/Linux
+### For MacOS/Linux
 > python3 keylogger.py
